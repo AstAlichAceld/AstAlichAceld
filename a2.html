@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>云子 - 云南特色非遗</title>
+    <style>
+        /* 原有页面基础样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding-bottom: 100px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+        }
+
+        .content {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .content img {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 2rem 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* 跳转index的箭头样式 */
+        .back-to-index {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: #2c3e50;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: background-color 0.3s, transform 0.3s;
+            z-index: 999;
+        }
+
+        .back-to-index:hover {
+            background-color: #3498db;
+            transform: translateY(-5px);
+        }
+
+        .back-to-index::after {
+            content: "";
+            width: 20px;
+            height: 20px;
+            border-top: 3px solid white;
+            border-right: 3px solid white;
+            transform: rotate(45deg);
+        }
+
+        .back-link {
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .back-to-index {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .back-to-index::after {
+                width: 16px;
+                height: 16px;
+            }
+
+            .title {
+                font-size: 2rem;
+            }
+
+            .content {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">云子详情</h1>
+        <div class="content">
+            <p>云子，又称“云窑子”“云扁”，始于唐代，盛于明清，是云南昆明的传统手工艺品，曾为皇家贡品,《全唐文》中就有 “子出滇南之炉” 的记载，明清时曾为贡品。现代由云南围棋厂传承恢复生产。
+原料工艺：以云南特有的紫英石、玛瑙等天然矿石为原料，经古法窑烧、手工滴制、打磨分拣而成，配方与火候控制为核心技艺。
+外观手感：白子温润如玉，微呈淡黄；黑子乌黑，对光观察边缘透碧绿色光环。质地细腻，落盘铿锵有韵，手感冬暖夏凉。</p>
+            <br>
+            <p>云子以云南特有的石英砂、长石、方解石等原料，经高温熔炼、手工滴制而成，白子温润如玉，黑子乌黑透亮，对光看呈碧绿色，质地坚硬，落子铿锵有声，是围棋爱好者的首选。</p>
+            <img src="https://p3-flow-imagex-sign.byteimg.com/labis/72a7055802c8c675e7e507c51cd156a9~tplv-a9rns2rl98-pc_smart_face_crop-v1:512:384.image?lk3s=8e244e95&rcl=2026030818132913FC8B71613573D1353E&rrcfp=cee388b0&x-expires=2088324816&x-signature=73eBCtai6OQxOgkTAGo0H8GA6Zo%3D" alt="云子">
+            <p>云子的制作工艺复杂，需经过选料、配料、熔炼、滴制、打磨、抛光等二十多道工序，每一颗棋子都需手工制作，成品率低，极具收藏价值。</p>
+        </div>
+    </div>
+
+    <!-- 底部跳转index的箭头 -->
+    <div class="back-to-index">
+        <a href="index.html" class="back-link"></a>
+    </div>
+</body>
+</html>
